@@ -1,0 +1,427 @@
+{
+  "pack": "ado_cat_pack_2",
+  "version": "2.0.0",
+  "model": {
+    "name": "a_c_cat_01",
+    "hash": 1462895032,
+    "hash_hex": "0x573201b8",
+    "hash_source": "derived (joaat) - matches the community peds list entry",
+    "native_preset_range_community": {
+      "min": 0,
+      "max": 2,
+      "note": "the community peds list reports 3 presets for a_c_cat_01; confirm on b1491"
+    },
+    "outfit_native": {
+      "hash": "0x77FF8D35EEC6BBC4",
+      "signature": "void(Ped ped, int presetId, BOOL p2)",
+      "runtime_name": "EquipMetaPedOutfitPreset",
+      "side": "client",
+      "since_build": 1207
+    }
+  },
+  "modes": [
+    "standalone",
+    "combined"
+  ],
+  "appearances": [
+    {
+      "key": "salt_short",
+      "name": "Salt and Pepper (Short)",
+      "name_pt": "Sal e Pimenta (Curto)",
+      "coat": "salt",
+      "fur": "short",
+      "model": "a_c_cat_01",
+      "model_hash": 1462895032,
+      "index_standalone": null,
+      "index_combined": null,
+      "index_status": "pending-metadata",
+      "index_evidence": "not decoded - compiled a_c_cat_01 ped metadata is not present offline",
+      "assets": {
+        "albedo": "ado_cat2_salt_ab",
+        "normal": "ado_cat2_salt_n",
+        "packed_ma": "ado_cat2_salt_ma",
+        "fur": "ado_cat2_salt_short_fur",
+        "iris": "ado_cat2_salt_iris",
+        "cornea": "ado_cat2_salt_cornea"
+      }
+    },
+    {
+      "key": "salt_fluffy",
+      "name": "Salt and Pepper (Fluffy)",
+      "name_pt": "Sal e Pimenta (Fofo)",
+      "coat": "salt",
+      "fur": "fluffy",
+      "model": "a_c_cat_01",
+      "model_hash": 1462895032,
+      "index_standalone": null,
+      "index_combined": null,
+      "index_status": "pending-metadata",
+      "index_evidence": "not decoded - compiled a_c_cat_01 ped metadata is not present offline",
+      "assets": {
+        "albedo": "ado_cat2_salt_ab",
+        "normal": "ado_cat2_salt_n",
+        "packed_ma": "ado_cat2_salt_ma",
+        "fur": "ado_cat2_salt_fluffy_fur",
+        "iris": "ado_cat2_salt_iris",
+        "cornea": "ado_cat2_salt_cornea"
+      }
+    },
+    {
+      "key": "bengal_short",
+      "name": "Bengal (Short)",
+      "name_pt": "Bengal (Curto)",
+      "coat": "bengal",
+      "fur": "short",
+      "model": "a_c_cat_01",
+      "model_hash": 1462895032,
+      "index_standalone": null,
+      "index_combined": null,
+      "index_status": "pending-metadata",
+      "index_evidence": "not decoded - compiled a_c_cat_01 ped metadata is not present offline",
+      "assets": {
+        "albedo": "ado_cat2_bengal_ab",
+        "normal": "ado_cat2_bengal_n",
+        "packed_ma": "ado_cat2_bengal_ma",
+        "fur": "ado_cat2_bengal_short_fur",
+        "iris": "ado_cat2_bengal_iris",
+        "cornea": "ado_cat2_bengal_cornea"
+      }
+    },
+    {
+      "key": "bengal_fluffy",
+      "name": "Bengal (Fluffy)",
+      "name_pt": "Bengal (Fofo)",
+      "coat": "bengal",
+      "fur": "fluffy",
+      "model": "a_c_cat_01",
+      "model_hash": 1462895032,
+      "index_standalone": null,
+      "index_combined": null,
+      "index_status": "pending-metadata",
+      "index_evidence": "not decoded - compiled a_c_cat_01 ped metadata is not present offline",
+      "assets": {
+        "albedo": "ado_cat2_bengal_ab",
+        "normal": "ado_cat2_bengal_n",
+        "packed_ma": "ado_cat2_bengal_ma",
+        "fur": "ado_cat2_bengal_fluffy_fur",
+        "iris": "ado_cat2_bengal_iris",
+        "cornea": "ado_cat2_bengal_cornea"
+      }
+    },
+    {
+      "key": "cinnamon_short",
+      "name": "Cinnamon (Short)",
+      "name_pt": "Canela (Curto)",
+      "coat": "cinnamon",
+      "fur": "short",
+      "model": "a_c_cat_01",
+      "model_hash": 1462895032,
+      "index_standalone": null,
+      "index_combined": null,
+      "index_status": "pending-metadata",
+      "index_evidence": "not decoded - compiled a_c_cat_01 ped metadata is not present offline",
+      "assets": {
+        "albedo": "ado_cat2_cinnamon_ab",
+        "normal": "ado_cat2_cinnamon_n",
+        "packed_ma": "ado_cat2_cinnamon_ma",
+        "fur": "ado_cat2_cinnamon_short_fur",
+        "iris": "ado_cat2_cinnamon_iris",
+        "cornea": "ado_cat2_cinnamon_cornea"
+      }
+    },
+    {
+      "key": "cinnamon_fluffy",
+      "name": "Cinnamon (Fluffy)",
+      "name_pt": "Canela (Fofo)",
+      "coat": "cinnamon",
+      "fur": "fluffy",
+      "model": "a_c_cat_01",
+      "model_hash": 1462895032,
+      "index_standalone": null,
+      "index_combined": null,
+      "index_status": "pending-metadata",
+      "index_evidence": "not decoded - compiled a_c_cat_01 ped metadata is not present offline",
+      "assets": {
+        "albedo": "ado_cat2_cinnamon_ab",
+        "normal": "ado_cat2_cinnamon_n",
+        "packed_ma": "ado_cat2_cinnamon_ma",
+        "fur": "ado_cat2_cinnamon_fluffy_fur",
+        "iris": "ado_cat2_cinnamon_iris",
+        "cornea": "ado_cat2_cinnamon_cornea"
+      }
+    },
+    {
+      "key": "ghost_short",
+      "name": "Ghost Black (Short)",
+      "name_pt": "Preto Fantasma (Curto)",
+      "coat": "ghost",
+      "fur": "short",
+      "model": "a_c_cat_01",
+      "model_hash": 1462895032,
+      "index_standalone": null,
+      "index_combined": null,
+      "index_status": "pending-metadata",
+      "index_evidence": "not decoded - compiled a_c_cat_01 ped metadata is not present offline",
+      "assets": {
+        "albedo": "ado_cat2_ghost_ab",
+        "normal": "ado_cat2_ghost_n",
+        "packed_ma": "ado_cat2_ghost_ma",
+        "fur": "ado_cat2_ghost_short_fur",
+        "iris": "ado_cat2_ghost_iris",
+        "cornea": "ado_cat2_ghost_cornea"
+      }
+    },
+    {
+      "key": "ghost_fluffy",
+      "name": "Ghost Black (Fluffy)",
+      "name_pt": "Preto Fantasma (Fofo)",
+      "coat": "ghost",
+      "fur": "fluffy",
+      "model": "a_c_cat_01",
+      "model_hash": 1462895032,
+      "index_standalone": null,
+      "index_combined": null,
+      "index_status": "pending-metadata",
+      "index_evidence": "not decoded - compiled a_c_cat_01 ped metadata is not present offline",
+      "assets": {
+        "albedo": "ado_cat2_ghost_ab",
+        "normal": "ado_cat2_ghost_n",
+        "packed_ma": "ado_cat2_ghost_ma",
+        "fur": "ado_cat2_ghost_fluffy_fur",
+        "iris": "ado_cat2_ghost_iris",
+        "cornea": "ado_cat2_ghost_cornea"
+      }
+    },
+    {
+      "key": "calico_short",
+      "name": "Dilute Calico (Short)",
+      "name_pt": "C\u00e1lice Dilu\u00eddo (Curto)",
+      "coat": "calico",
+      "fur": "short",
+      "model": "a_c_cat_01",
+      "model_hash": 1462895032,
+      "index_standalone": null,
+      "index_combined": null,
+      "index_status": "pending-metadata",
+      "index_evidence": "not decoded - compiled a_c_cat_01 ped metadata is not present offline",
+      "assets": {
+        "albedo": "ado_cat2_calico_ab",
+        "normal": "ado_cat2_calico_n",
+        "packed_ma": "ado_cat2_calico_ma",
+        "fur": "ado_cat2_calico_short_fur",
+        "iris": "ado_cat2_calico_iris",
+        "cornea": "ado_cat2_calico_cornea"
+      }
+    },
+    {
+      "key": "calico_fluffy",
+      "name": "Dilute Calico (Fluffy)",
+      "name_pt": "C\u00e1lice Dilu\u00eddo (Fofo)",
+      "coat": "calico",
+      "fur": "fluffy",
+      "model": "a_c_cat_01",
+      "model_hash": 1462895032,
+      "index_standalone": null,
+      "index_combined": null,
+      "index_status": "pending-metadata",
+      "index_evidence": "not decoded - compiled a_c_cat_01 ped metadata is not present offline",
+      "assets": {
+        "albedo": "ado_cat2_calico_ab",
+        "normal": "ado_cat2_calico_n",
+        "packed_ma": "ado_cat2_calico_ma",
+        "fur": "ado_cat2_calico_fluffy_fur",
+        "iris": "ado_cat2_calico_iris",
+        "cornea": "ado_cat2_calico_cornea"
+      }
+    },
+    {
+      "key": "tuxedo_short",
+      "name": "Tuxedo (Short)",
+      "name_pt": "Fraque (Curto)",
+      "coat": "tuxedo",
+      "fur": "short",
+      "model": "a_c_cat_01",
+      "model_hash": 1462895032,
+      "index_standalone": null,
+      "index_combined": null,
+      "index_status": "pending-metadata",
+      "index_evidence": "not decoded - compiled a_c_cat_01 ped metadata is not present offline",
+      "assets": {
+        "albedo": "ado_cat2_tuxedo_ab",
+        "normal": "ado_cat2_tuxedo_n",
+        "packed_ma": "ado_cat2_tuxedo_ma",
+        "fur": "ado_cat2_tuxedo_short_fur",
+        "iris": "ado_cat2_tuxedo_iris",
+        "cornea": "ado_cat2_tuxedo_cornea"
+      }
+    },
+    {
+      "key": "tuxedo_fluffy",
+      "name": "Tuxedo (Fluffy)",
+      "name_pt": "Fraque (Fofo)",
+      "coat": "tuxedo",
+      "fur": "fluffy",
+      "model": "a_c_cat_01",
+      "model_hash": 1462895032,
+      "index_standalone": null,
+      "index_combined": null,
+      "index_status": "pending-metadata",
+      "index_evidence": "not decoded - compiled a_c_cat_01 ped metadata is not present offline",
+      "assets": {
+        "albedo": "ado_cat2_tuxedo_ab",
+        "normal": "ado_cat2_tuxedo_n",
+        "packed_ma": "ado_cat2_tuxedo_ma",
+        "fur": "ado_cat2_tuxedo_fluffy_fur",
+        "iris": "ado_cat2_tuxedo_iris",
+        "cornea": "ado_cat2_tuxedo_cornea"
+      }
+    }
+  ],
+  "props": [
+    {
+      "key": "bowl",
+      "archetype": "ado_cat2_bowl",
+      "ydr": "ado_cat2_bowl.ydr",
+      "ytd": "ado_cat2_bowl.ytd",
+      "ytyp": "ado_cat2_props.ytyp",
+      "size_m": [
+        0.18,
+        0.18,
+        0.0507
+      ],
+      "tris": 1065,
+      "verts": 545,
+      "ground_pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "collision": {
+        "type": "cylinder_or_box",
+        "simple": true,
+        "shapes": [
+          {
+            "kind": "box",
+            "half": [
+              0.09,
+              0.09,
+              0.025
+            ],
+            "centre": [
+              0.0,
+              0.0,
+              0.025
+            ]
+          }
+        ]
+      },
+      "textures": {
+        "albedo": "ado_cat2_bowl_ab",
+        "normal": "ado_cat2_bowl_nm",
+        "packed_ma": "ado_cat2_bowl_ma",
+        "common_mb": "ado_cat2_bowl_mb"
+      },
+      "binary_status": "not built - RDR3 rigid-prop export unavailable offline"
+    },
+    {
+      "key": "post",
+      "archetype": "ado_cat2_post",
+      "ydr": "ado_cat2_post.ydr",
+      "ytd": "ado_cat2_post.ytd",
+      "ytyp": "ado_cat2_props.ytyp",
+      "size_m": [
+        0.3599,
+        0.3599,
+        0.58
+      ],
+      "tris": 2480,
+      "verts": 1284,
+      "ground_pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "collision": {
+        "type": "box_plus_cylinder",
+        "simple": true,
+        "shapes": [
+          {
+            "kind": "box",
+            "half": [
+              0.18,
+              0.18,
+              0.0225
+            ],
+            "centre": [
+              0.0,
+              0.0,
+              0.0225
+            ]
+          },
+          {
+            "kind": "cylinder",
+            "radius": 0.045,
+            "half_height": 0.245,
+            "centre": [
+              0.0,
+              0.0,
+              0.335
+            ]
+          }
+        ]
+      },
+      "textures": {
+        "albedo": "ado_cat2_post_ab",
+        "normal": "ado_cat2_post_nm",
+        "packed_ma": "ado_cat2_post_ma",
+        "common_mb": "ado_cat2_post_mb"
+      },
+      "binary_status": "not built - RDR3 rigid-prop export unavailable offline"
+    },
+    {
+      "key": "bed",
+      "archetype": "ado_cat2_bed",
+      "ydr": "ado_cat2_bed.ydr",
+      "ytd": "ado_cat2_bed.ytd",
+      "ytyp": "ado_cat2_props.ytyp",
+      "size_m": [
+        0.56,
+        0.4323,
+        0.1023
+      ],
+      "tris": 4416,
+      "verts": 2177,
+      "ground_pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "collision": {
+        "type": "flat_box",
+        "simple": true,
+        "shapes": [
+          {
+            "kind": "box",
+            "half": [
+              0.28,
+              0.215,
+              0.03
+            ],
+            "centre": [
+              0.0,
+              0.0,
+              0.03
+            ]
+          }
+        ]
+      },
+      "textures": {
+        "albedo": "ado_cat2_bed_ab",
+        "normal": "ado_cat2_bed_nm",
+        "packed_ma": "ado_cat2_bed_ma",
+        "common_mb": "ado_cat2_bed_mb"
+      },
+      "binary_status": "not built - RDR3 rigid-prop export unavailable offline"
+    }
+  ]
+}

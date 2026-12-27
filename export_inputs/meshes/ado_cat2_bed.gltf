@@ -1,0 +1,199 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "ADO make_props.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "ado_cat2_bed"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ado_cat2_bed",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "TEXCOORD_0": 2
+     },
+     "indices": 1,
+     "material": 0,
+     "mode": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "TEXCOORD_0": 4
+     },
+     "indices": 3,
+     "material": 1,
+     "mode": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "TEXCOORD_0": 6
+     },
+     "indices": 5,
+     "material": 2,
+     "mode": 4
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "ado_cat2_bed_woven",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.55,
+     0.26,
+     0.21,
+     1.0
+    ],
+    "metallicFactor": 0.3,
+    "roughnessFactor": 0.92
+   }
+  },
+  {
+   "name": "ado_cat2_bed_piping",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.9,
+     0.85,
+     0.74,
+     1.0
+    ],
+    "metallicFactor": 0.35,
+    "roughnessFactor": 0.85
+   }
+  },
+  {
+   "name": "ado_cat2_bed_hollow",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.48,
+     0.24,
+     0.2,
+     1.0
+    ],
+    "metallicFactor": 0.3,
+    "roughnessFactor": 0.95
+   }
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 2177,
+   "type": "VEC3",
+   "min": [
+    -0.27250000834465027,
+    -0.21613137423992157,
+    0.0
+   ],
+   "max": [
+    0.2874999940395355,
+    0.21613137423992157,
+    0.1023000031709671
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5125,
+   "count": 8448,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 8448,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 768,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 768,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5125,
+   "count": 4032,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 4032,
+   "type": "VEC2"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 26124,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 26124,
+   "byteLength": 33792,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 59916,
+   "byteLength": 67584,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 127500,
+   "byteLength": 3072,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 130572,
+   "byteLength": 6144,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 136716,
+   "byteLength": 16128,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 152844,
+   "byteLength": 32256,
+   "target": 34962
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "ado_cat2_bed.bin",
+   "byteLength": 185100
+  }
+ ]
+}

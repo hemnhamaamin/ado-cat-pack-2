@@ -1,0 +1,235 @@
+{
+  "pack": "ado_cat_pack_2",
+  "order": "reference front-row order",
+  "note": "Numeric indices are filled only from the compiled metadata. null means unresolved and MUST NOT be substituted by an offset guess.",
+  "modes": {
+    "standalone": {
+      "status": "PENDING",
+      "reason": "base ped metadata for a_c_cat_01 not available offline",
+      "slots": [
+        {
+          "order": 1,
+          "key": "salt_short",
+          "name": "Salt and Pepper (Short)",
+          "coat": "salt",
+          "fur": "short",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 2,
+          "key": "salt_fluffy",
+          "name": "Salt and Pepper (Fluffy)",
+          "coat": "salt",
+          "fur": "fluffy",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 3,
+          "key": "bengal_short",
+          "name": "Bengal (Short)",
+          "coat": "bengal",
+          "fur": "short",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 4,
+          "key": "bengal_fluffy",
+          "name": "Bengal (Fluffy)",
+          "coat": "bengal",
+          "fur": "fluffy",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 5,
+          "key": "cinnamon_short",
+          "name": "Cinnamon (Short)",
+          "coat": "cinnamon",
+          "fur": "short",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 6,
+          "key": "cinnamon_fluffy",
+          "name": "Cinnamon (Fluffy)",
+          "coat": "cinnamon",
+          "fur": "fluffy",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 7,
+          "key": "ghost_short",
+          "name": "Ghost Black (Short)",
+          "coat": "ghost",
+          "fur": "short",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 8,
+          "key": "ghost_fluffy",
+          "name": "Ghost Black (Fluffy)",
+          "coat": "ghost",
+          "fur": "fluffy",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 9,
+          "key": "calico_short",
+          "name": "Dilute Calico (Short)",
+          "coat": "calico",
+          "fur": "short",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 10,
+          "key": "calico_fluffy",
+          "name": "Dilute Calico (Fluffy)",
+          "coat": "calico",
+          "fur": "fluffy",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 11,
+          "key": "tuxedo_short",
+          "name": "Tuxedo (Short)",
+          "coat": "tuxedo",
+          "fur": "short",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 12,
+          "key": "tuxedo_fluffy",
+          "name": "Tuxedo (Fluffy)",
+          "coat": "tuxedo",
+          "fur": "fluffy",
+          "index": null,
+          "index_source": "unresolved"
+        }
+      ]
+    },
+    "combined": {
+      "status": "PENDING",
+      "reason": "combined metadata not built - Cat Pack 1 v1.0.2 not installed here",
+      "slots": [
+        {
+          "order": 1,
+          "key": "salt_short",
+          "name": "Salt and Pepper (Short)",
+          "coat": "salt",
+          "fur": "short",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 2,
+          "key": "salt_fluffy",
+          "name": "Salt and Pepper (Fluffy)",
+          "coat": "salt",
+          "fur": "fluffy",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 3,
+          "key": "bengal_short",
+          "name": "Bengal (Short)",
+          "coat": "bengal",
+          "fur": "short",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 4,
+          "key": "bengal_fluffy",
+          "name": "Bengal (Fluffy)",
+          "coat": "bengal",
+          "fur": "fluffy",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 5,
+          "key": "cinnamon_short",
+          "name": "Cinnamon (Short)",
+          "coat": "cinnamon",
+          "fur": "short",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 6,
+          "key": "cinnamon_fluffy",
+          "name": "Cinnamon (Fluffy)",
+          "coat": "cinnamon",
+          "fur": "fluffy",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 7,
+          "key": "ghost_short",
+          "name": "Ghost Black (Short)",
+          "coat": "ghost",
+          "fur": "short",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 8,
+          "key": "ghost_fluffy",
+          "name": "Ghost Black (Fluffy)",
+          "coat": "ghost",
+          "fur": "fluffy",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 9,
+          "key": "calico_short",
+          "name": "Dilute Calico (Short)",
+          "coat": "calico",
+          "fur": "short",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 10,
+          "key": "calico_fluffy",
+          "name": "Dilute Calico (Fluffy)",
+          "coat": "calico",
+          "fur": "fluffy",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 11,
+          "key": "tuxedo_short",
+          "name": "Tuxedo (Short)",
+          "coat": "tuxedo",
+          "fur": "short",
+          "index": null,
+          "index_source": "unresolved"
+        },
+        {
+          "order": 12,
+          "key": "tuxedo_fluffy",
+          "name": "Tuxedo (Fluffy)",
+          "coat": "tuxedo",
+          "fur": "fluffy",
+          "index": null,
+          "index_source": "unresolved"
+        }
+      ]
+    }
+  }
+}

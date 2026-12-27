@@ -1,0 +1,245 @@
+{
+ "asset": {
+  "version": "2.0",
+  "generator": "ADO make_props.py"
+ },
+ "scene": 0,
+ "scenes": [
+  {
+   "nodes": [
+    0
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "mesh": 0,
+   "name": "ado_cat2_post"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "ado_cat2_post",
+   "primitives": [
+    {
+     "attributes": {
+      "POSITION": 0,
+      "TEXCOORD_0": 2
+     },
+     "indices": 1,
+     "material": 0,
+     "mode": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "TEXCOORD_0": 4
+     },
+     "indices": 3,
+     "material": 1,
+     "mode": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "TEXCOORD_0": 6
+     },
+     "indices": 5,
+     "material": 2,
+     "mode": 4
+    },
+    {
+     "attributes": {
+      "POSITION": 0,
+      "TEXCOORD_0": 8
+     },
+     "indices": 7,
+     "material": 3,
+     "mode": 4
+    }
+   ]
+  }
+ ],
+ "materials": [
+  {
+   "name": "ado_cat2_post_oak",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.42,
+     0.3,
+     0.19,
+     1.0
+    ],
+    "metallicFactor": 0.02,
+    "roughnessFactor": 0.7
+   }
+  },
+  {
+   "name": "ado_cat2_post_sisal",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.66,
+     0.52,
+     0.26,
+     1.0
+    ],
+    "metallicFactor": 0.1,
+    "roughnessFactor": 0.88
+   }
+  },
+  {
+   "name": "ado_cat2_post_cap",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.38,
+     0.27,
+     0.17,
+     1.0
+    ],
+    "metallicFactor": 0.02,
+    "roughnessFactor": 0.66
+   }
+  },
+  {
+   "name": "ado_cat2_post_captop",
+   "pbrMetallicRoughness": {
+    "baseColorFactor": [
+     0.46,
+     0.33,
+     0.21,
+     1.0
+    ],
+    "metallicFactor": 0.02,
+    "roughnessFactor": 0.6
+   }
+  }
+ ],
+ "accessors": [
+  {
+   "bufferView": 0,
+   "componentType": 5126,
+   "count": 1284,
+   "type": "VEC3",
+   "min": [
+    -0.17995068430900574,
+    -0.17995068430900574,
+    0.0
+   ],
+   "max": [
+    0.17995068430900574,
+    0.17995068430900574,
+    0.5799999833106995
+   ]
+  },
+  {
+   "bufferView": 1,
+   "componentType": 5125,
+   "count": 240,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 2,
+   "componentType": 5126,
+   "count": 240,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 3,
+   "componentType": 5125,
+   "count": 6240,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 4,
+   "componentType": 5126,
+   "count": 6240,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 5,
+   "componentType": 5125,
+   "count": 240,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 6,
+   "componentType": 5126,
+   "count": 240,
+   "type": "VEC2"
+  },
+  {
+   "bufferView": 7,
+   "componentType": 5125,
+   "count": 720,
+   "type": "SCALAR"
+  },
+  {
+   "bufferView": 8,
+   "componentType": 5126,
+   "count": 720,
+   "type": "VEC2"
+  }
+ ],
+ "bufferViews": [
+  {
+   "buffer": 0,
+   "byteOffset": 0,
+   "byteLength": 15408,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 15408,
+   "byteLength": 960,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 16368,
+   "byteLength": 1920,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 18288,
+   "byteLength": 24960,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 43248,
+   "byteLength": 49920,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 93168,
+   "byteLength": 960,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 94128,
+   "byteLength": 1920,
+   "target": 34962
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 96048,
+   "byteLength": 2880,
+   "target": 34963
+  },
+  {
+   "buffer": 0,
+   "byteOffset": 98928,
+   "byteLength": 5760,
+   "target": 34962
+  }
+ ],
+ "buffers": [
+  {
+   "uri": "ado_cat2_post.bin",
+   "byteLength": 104688
+  }
+ ]
+}

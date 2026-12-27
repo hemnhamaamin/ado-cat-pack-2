@@ -1,0 +1,191 @@
+{
+  "ado_cat2_bowl": {
+    "class": "rigid_prop",
+    "ground_pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "collision": {
+      "type": "cylinder_or_box",
+      "simple": true,
+      "shapes": [
+        {
+          "kind": "box",
+          "half": [
+            0.09,
+            0.09,
+            0.025
+          ],
+          "centre": [
+            0.0,
+            0.0,
+            0.025
+          ]
+        }
+      ]
+    },
+    "design_size_cm": [
+      18.0,
+      18.0,
+      5.0
+    ],
+    "note": "Hollow interior so the muzzle reaches the floor of the dish; base level with the floor. Test head clearance with the cat at rest.",
+    "verts": 545,
+    "tris": 1065,
+    "materials": [
+      "ado_cat2_bowl_enamel",
+      "ado_cat2_bowl_glaze",
+      "ado_cat2_bowl_rim",
+      "ado_cat2_bowl_under"
+    ],
+    "bbox_min": [
+      -0.09,
+      -0.09,
+      0.0
+    ],
+    "bbox_max": [
+      0.09,
+      0.09,
+      0.0507
+    ],
+    "size_m": [
+      0.18,
+      0.18,
+      0.0507
+    ],
+    "surface_area_m2": 0.07072,
+    "degenerate_tris": 0,
+    "min_z": 0.0,
+    "obj_faces_written": 1065
+  },
+  "ado_cat2_post": {
+    "class": "rigid_prop",
+    "ground_pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "collision": {
+      "type": "box_plus_cylinder",
+      "simple": true,
+      "shapes": [
+        {
+          "kind": "box",
+          "half": [
+            0.18,
+            0.18,
+            0.0225
+          ],
+          "centre": [
+            0.0,
+            0.0,
+            0.0225
+          ]
+        },
+        {
+          "kind": "cylinder",
+          "radius": 0.045,
+          "half_height": 0.245,
+          "centre": [
+            0.0,
+            0.0,
+            0.335
+          ]
+        }
+      ]
+    },
+    "design_size_cm": [
+      36.0,
+      36.0,
+      58.0
+    ],
+    "note": "Upright plumb, pivot at floor level, rope fraying concentrated at forepaw height (z 0.15-0.30).",
+    "verts": 1284,
+    "tris": 2480,
+    "materials": [
+      "ado_cat2_post_oak",
+      "ado_cat2_post_sisal",
+      "ado_cat2_post_cap",
+      "ado_cat2_post_captop"
+    ],
+    "bbox_min": [
+      -0.17995,
+      -0.17995,
+      0.0
+    ],
+    "bbox_max": [
+      0.17995,
+      0.17995,
+      0.58
+    ],
+    "size_m": [
+      0.3599,
+      0.3599,
+      0.58
+    ],
+    "surface_area_m2": 0.47819,
+    "degenerate_tris": 0,
+    "min_z": 0.0,
+    "obj_faces_written": 2480
+  },
+  "ado_cat2_bed": {
+    "class": "rigid_prop",
+    "ground_pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "collision": {
+      "type": "flat_box",
+      "simple": true,
+      "shapes": [
+        {
+          "kind": "box",
+          "half": [
+            0.28,
+            0.215,
+            0.03
+          ],
+          "centre": [
+            0.0,
+            0.0,
+            0.03
+          ]
+        }
+      ]
+    },
+    "design_size_cm": [
+      56.0,
+      43.0,
+      11.0
+    ],
+    "note": "Low entrance, shallow hollow. Collision profile is deliberately flat so the animal is never lifted above the cushion surface.",
+    "verts": 2177,
+    "tris": 4416,
+    "materials": [
+      "ado_cat2_bed_woven",
+      "ado_cat2_bed_piping",
+      "ado_cat2_bed_hollow"
+    ],
+    "bbox_min": [
+      -0.2725,
+      -0.21613,
+      0.0
+    ],
+    "bbox_max": [
+      0.2875,
+      0.21613,
+      0.1023
+    ],
+    "size_m": [
+      0.56,
+      0.4323,
+      0.1023
+    ],
+    "surface_area_m2": 0.53289,
+    "degenerate_tris": 0,
+    "min_z": 0.0,
+    "obj_faces_written": 4416
+  }
+}

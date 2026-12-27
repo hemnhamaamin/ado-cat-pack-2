@@ -1,0 +1,15 @@
+file,kind,must_contain,built_from,priority,status
+ado_cat2_cat.ytd,texture dictionary,"42 cat textures: 6x(ab 2048, n 1024, ma 1024, iris 512 BC3, cornea 256) + 12 fur maps 512",source/textures/compressed (42 cat DDS),CORE,"DONE - 4,935,806 B, RSC8 v2"
+ado_cat2_bowl.ytd,texture dictionary,4 prop maps for the bowl,source/authoring/props/ado_cat2_bowl_*.png -> DDS,CORE,"DONE - 294,746 B, RSC8 v2"
+ado_cat2_post.ytd,texture dictionary,4 prop maps for the post,source/authoring/props/ado_cat2_post_*.png -> DDS,CORE,"DONE - 148,876 B, RSC8 v2"
+ado_cat2_bed.ytd,texture dictionary,4 prop maps for the bed,source/authoring/props/ado_cat2_bed_*.png -> DDS,CORE,"DONE - 279,682 B, RSC8 v2"
+ado_cat2_bowl.ydr,static drawable,"bowl mesh 3195 verts / 1065 tris, 18x18x5.07 cm",source/props/obj/ado_cat2_bowl.obj -> RDR2Drawable XML,CORE,"DONE - 18,483 B, RSC8 v162"
+ado_cat2_post.ydr,static drawable,"post mesh 7440 verts / 2480 tris, 36x36x58 cm",source/props/obj/ado_cat2_post.obj -> RDR2Drawable XML,CORE,"DONE - 39,720 B, RSC8 v162"
+ado_cat2_bed.ydr,static drawable,"bed mesh 13248 verts / 4416 tris, 56x43.2x10.2 cm",source/props/obj/ado_cat2_bed.obj -> RDR2Drawable XML,CORE,"DONE - 80,276 B, RSC8 v162"
+a_c_cat_01.ydd,cat drawable dictionary,"12 skinned variations of the vanilla cat, weights bound to the a_c_cat_01 skeleton",base a_c_cat_01.ydd from your own game + the atlas layout + ado_cat2_cat.ytd,CORE,MISSING - needs the vanilla skeleton
+peds.ymt,ped metadata,a_c_cat_01 with outfit variations 3-14 = salt_short ... tuxedo_fluffy; presets 0-2 untouched,base peds.ymt from your own game as template,CORE,MISSING - needs a vanilla template
+ado_cat2_props.ytyp,archetype definitions,archetypes ado_cat2_bowl / _post / _bed pointing at the three .ydr/.ytd pairs,source/tools/make_ytyp.py from the compiled .ydr headers (bounding boxes + radii),CORE,"RAW XML - 2,973 B, 3 archetypes, valid CMapTypes; wired with DLC_ITYP_REQUEST. Compile in CodeWalker if a build rejects raw XML."
+ado_cat2_cat.ymt,ped metadata (alternative name),"same content as peds.ymt: a_c_cat_01 with outfit presets 3-14, presets 0-2 untouched",your own peds.ymt merged per docs/COEXISTENCE.md,CORE,MISSING - one metadata owner only; finalize_stream.py accepts peds.ymt or ado_cat2_cat.ymt
+decode_ymt.py,tool (not streamed),turns a .ymt dump into confirmed outfit indices,source/tools/decode_ymt.py -> source/authoring/decoded_indices.json,CORE,DONE - evidence scan + human-confirmed mapping; refuses to guess
+apply_indices.py,tool (not streamed),fills index_standalone/index_status and regenerates the json tables,source/tools/apply_indices.py,CORE,"DONE - validates 12 unique indices, none in the vanilla 0-2 range"
+finalize_stream.py,tool (not streamed),verifies stream/ and writes the managed data_file block in fxmanifest.lua,source/tools/finalize_stream.py,CORE,DONE - activates PED_METADATA_FILE only after a decoded record exists

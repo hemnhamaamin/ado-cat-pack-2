@@ -1,0 +1,218 @@
+{
+  "atlas": "ado_cat2_coat_atlas",
+  "resolution": [
+    2048,
+    2048
+  ],
+  "note": "Art-side working layout. Re-project to base a_c_cat_01 UVs at export.",
+  "islands": {
+    "flank_L": {
+      "box": [
+        0,
+        0,
+        768,
+        1024
+      ],
+      "wraps_u": true,
+      "size": [
+        768,
+        1024
+      ]
+    },
+    "flank_R": {
+      "box": [
+        768,
+        0,
+        1536,
+        1024
+      ],
+      "wraps_u": true,
+      "size": [
+        768,
+        1024
+      ]
+    },
+    "spine": {
+      "box": [
+        1536,
+        0,
+        2048,
+        384
+      ],
+      "wraps_u": true,
+      "size": [
+        512,
+        384
+      ]
+    },
+    "chest": {
+      "box": [
+        1536,
+        384,
+        2048,
+        768
+      ],
+      "wraps_u": true,
+      "size": [
+        512,
+        384
+      ]
+    },
+    "head": {
+      "box": [
+        1536,
+        768,
+        2048,
+        1280
+      ],
+      "wraps_u": true,
+      "size": [
+        512,
+        512
+      ]
+    },
+    "face": {
+      "box": [
+        1536,
+        1280,
+        2048,
+        1536
+      ],
+      "wraps_u": true,
+      "size": [
+        512,
+        256
+      ]
+    },
+    "foreleg_L": {
+      "box": [
+        0,
+        1024,
+        384,
+        1536
+      ],
+      "wraps_u": true,
+      "size": [
+        384,
+        512
+      ]
+    },
+    "foreleg_R": {
+      "box": [
+        384,
+        1024,
+        768,
+        1536
+      ],
+      "wraps_u": true,
+      "size": [
+        384,
+        512
+      ]
+    },
+    "hindleg_L": {
+      "box": [
+        768,
+        1024,
+        1152,
+        1536
+      ],
+      "wraps_u": true,
+      "size": [
+        384,
+        512
+      ]
+    },
+    "hindleg_R": {
+      "box": [
+        1152,
+        1024,
+        1536,
+        1536
+      ],
+      "wraps_u": true,
+      "size": [
+        384,
+        512
+      ]
+    },
+    "tail": {
+      "box": [
+        0,
+        1536,
+        768,
+        1792
+      ],
+      "wraps_u": true,
+      "size": [
+        768,
+        256
+      ]
+    },
+    "belly": {
+      "box": [
+        768,
+        1536,
+        1280,
+        1792
+      ],
+      "wraps_u": true,
+      "size": [
+        512,
+        256
+      ]
+    },
+    "paws": {
+      "box": [
+        0,
+        1792,
+        512,
+        2048
+      ],
+      "wraps_u": true,
+      "size": [
+        512,
+        256
+      ]
+    },
+    "skin": {
+      "box": [
+        512,
+        1792,
+        1024,
+        2048
+      ],
+      "wraps_u": false,
+      "size": [
+        512,
+        256
+      ]
+    },
+    "ears": {
+      "box": [
+        1024,
+        1792,
+        1536,
+        2048
+      ],
+      "wraps_u": false,
+      "size": [
+        512,
+        256
+      ]
+    },
+    "misc": {
+      "box": [
+        1536,
+        1536,
+        2048,
+        1792
+      ],
+      "wraps_u": false,
+      "size": [
+        512,
+        256
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+newmtl ado_cat2_post_oak
+Kd 0.42 0.3 0.19
+Pr 0.700
+Pm 0.020
+illum 2
+
+newmtl ado_cat2_post_sisal
+Kd 0.66 0.52 0.26
+Pr 0.880
+Pm 0.100
+illum 2
+
+newmtl ado_cat2_post_cap
+Kd 0.38 0.27 0.17
+Pr 0.660
+Pm 0.020
+illum 2
+
+newmtl ado_cat2_post_captop
+Kd 0.46 0.33 0.21
+Pr 0.600
+Pm 0.020
+illum 2
+
